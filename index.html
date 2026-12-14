@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jalə Həsənli — saytlar və veb tətbiqlər</title>
+<meta name="description" content="Bakıda kafe, salon, klinika, mağaza və startaplar üçün saytlar. Full-stack developer: .NET, AI, frontend. 3–7 gündə hazır.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#211e1b;--char2:#2c2824;--ivory:#f5f0e8;--paper:#f2ede5;--paper2:#e8e1d6;--ink:#1b1815;--mut:#57514a;--soft:#c8beb1;--line:#d5cbbd;--lil:#cdb9ec;--acc:#b5532f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 Onest,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,60px)}
+.script{font-family:"Pinyon Script",cursive;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 17px Onest,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.light{background:var(--ivory);color:var(--ink)}.light:hover{background:#fff}
+.ghost{box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}
+.ink{background:var(--ink);color:var(--ivory)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.kick{display:inline-block;font:600 14px Onest,sans-serif;color:var(--acc);margin-bottom:12px}
+.ph{background:linear-gradient(135deg,#3a332c,#1f1b18)}
+.ph img{width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(33,30,27,.94);backdrop-filter:blur(8px);color:var(--ivory)}
+nav .wrap{display:flex;align-items:center;gap:26px;min-height:68px;flex-wrap:wrap}
+.me{margin-right:auto;text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.me b{font:600 22px "Playfair Display",serif}
+.me span{font-size:14px;color:var(--soft)}
+.nl{display:flex;gap:26px}.nl a{text-decoration:none;color:#ddd4c8;font-size:16px}.nl a:hover{color:#fff}
+.lang{display:flex;border:1px solid #4a443e;border-radius:999px;padding:3px}
+.lang button{background:none;border:0;min-width:44px;min-height:38px;border-radius:999px;font:600 14px Onest;color:#ddd4c8;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ivory);color:var(--ink)}
+@media(max-width:900px){.nl{display:none}.me span{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="me" href="#top"><b>Jalə Həsənli</b><span data-t="role">full-stack developer · Bakı</span></a>
+  <div class="nl"><a href="#styles" data-t="nS">Dizaynlar</a><a href="#works" data-t="nW">İşlərim</a><a href="#prices" data-t="nP">Qiymətlər</a><a href="#contact" data-t="nC">Əlaqə</a></div>
+  <div class="lang" role="group" aria-label="Dil"><button data-l="az">AZ</button><button data-l="ru">RU</button></div>
+</div></nav>
+
+<style>
+.hero{position:relative;color:var(--ivory);overflow:hidden;min-height:min(92vh,820px);display:flex;align-items:center;background:var(--char)}
+.hero .bg{position:absolute;inset:0}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,22,19,.72),rgba(25,22,19,.82) 60%,rgba(25,22,19,.96))}
+.comp{position:relative;z-index:1;max-width:940px;margin:0 auto;text-align:center;padding:70px 0 90px}
+.comp .kick{color:#e5dccf;font-size:15px}
+.big{display:block;font-family:"Playfair Display",serif;font-weight:500;line-height:.9;text-transform:uppercase;letter-spacing:-.005em}
+.l1{font-size:clamp(60px,12vw,150px)}
+.l1 .script,.l3 .script{text-transform:none;font-size:1.22em;line-height:0;vertical-align:-.08em;margin-right:-.06em}
+.row2{display:flex;justify-content:center;align-items:center;gap:clamp(14px,3vw,36px);margin:6px 0}
+.l2{font-size:clamp(44px,8vw,100px)}
+.note{flex:none;width:min(290px,82vw);position:relative;font:italic 500 clamp(17px,1.9vw,21px)/1.35 "Playfair Display",serif;padding:20px 26px}
+.note svg{position:absolute;inset:-6px -14px;width:calc(100% + 28px);height:calc(100% + 12px);overflow:visible}
+.l3{font-size:clamp(60px,12vw,150px)}
+.sub{max-width:33em;margin:30px auto 0;color:#e5dccf;font-size:19px}
+.cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+.trust{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:40px;font-size:15px;color:#d6ccbf}
+.trust b{color:#fff;font-weight:600}
+@media(max-width:700px){.row2{flex-direction:column;gap:6px}}
+</style>
+<header class="hero" id="top">
+  <div class="bg ph"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=70" alt="" onerror="this.remove()"></div>
+  <div class="wrap"><div class="comp">
+    <span class="kick" data-t="e1">Biznesiniz üçün</span>
+    <span class="big l1"><span class="script">Ö</span>z</span>
+    <div class="row2">
+      <span class="big l2" data-t="hw2">saytınızı</span>
+      <div class="note"><svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><path d="M152 6C70 4 8 24 10 58c2 34 72 48 150 46 78-2 132-20 130-52C288 22 226 4 150 8 118 10 96 14 84 18" fill="none" stroke="#cdb9ec" stroke-width="2" stroke-linecap="round"/></svg><span data-t="note">kafe, salon, klinika, mağaza — hər sahəyə öz dizaynı</span></div>
+    </div>
+    <span class="big l3"><span class="script">Q</span><span data-t="hw3">uraq</span></span>
+    <p class="sub" data-t="sub">Şablon yox — sizin rənglərinizlə, şəkillərinizlə və müştərilərinizə uyğun. Menyu, kataloq, onlayn yazılış, sifariş birbaşa WhatsApp-a.</p>
+    <div class="cta"><a class="btn light wa" href="#contact" data-t="cta1">WhatsApp-a yaz</a><a class="btn ghost" href="#works" data-t="cta2">İşlərimə bax</a></div>
+    <div class="trust"><span><b>10+</b> <span data-t="tr1">layihə</span></span><span><b data-t="tr2b">2-ci yer</b> <span data-t="tr2">AI agent müsabiqəsi</span></span><span><b>.NET · AI · Frontend</b></span></div>
+  </div></div>
+</header>
+
+<style>
+.mq{background:var(--paper2);border-bottom:1px solid var(--line);overflow:hidden;padding:16px 0}
+.mq div{display:flex;gap:40px;width:max-content;animation:run 40s linear infinite;font:italic 500 24px "Playfair Display",serif;white-space:nowrap;color:var(--mut)}
+.mq span::after{content:"✦";margin-left:40px;font-style:normal;font-size:13px;color:#b0a594;vertical-align:middle}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.styles{padding:100px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:42px}
+.sh p{margin:0;color:var(--mut);max-width:28em}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.tile{position:relative;border-radius:20px;overflow:hidden;min-height:400px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;grid-column:span 2;isolation:isolate}
+.tile.w3{grid-column:span 3;min-height:440px}
+.tile .ph{position:absolute;inset:0;z-index:-2}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
+.tile .in{padding:26px}
+.tile .tag{position:absolute;top:18px;left:18px;font:600 13px Onest;background:rgba(255,255,255,.92);color:var(--ink);padding:6px 12px;border-radius:999px}
+.tile h3{font-size:30px;margin-bottom:6px}
+.tile p{margin:0;font-size:15.5px;color:#eee6da;max-width:24em}
+.tile .feat{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tile .feat span{font-size:13px;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 11px}
+/* per-industry type treatments */
+.t-cafe h3{font-style:italic;font-weight:500;font-size:36px}
+.t-salon h3{font-family:"Pinyon Script",cursive;font-weight:400;font-size:44px;line-height:1}
+.t-clinic::before{background:linear-gradient(180deg,rgba(8,40,52,0) 25%,rgba(8,40,52,.88))}
+.t-clinic h3{font-family:Onest,sans-serif;font-weight:700;letter-spacing:-.02em}
+.t-space::before{background:linear-gradient(180deg,rgba(5,6,20,.1),rgba(5,6,20,.9))}
+.t-space h3{font-family:Onest,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:26px}
+.t-resto::before{background:linear-gradient(180deg,rgba(14,30,22,.1) 20%,rgba(14,30,22,.9))}
+.t-resto h3{text-transform:uppercase;letter-spacing:.12em;font-weight:500;font-size:28px}
+.t-shop::before{background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.7))}
+.t-shop h3{font-size:40px;font-weight:500}
+@media(max-width:960px){.tile,.tile.w3{grid-column:span 3}}
+@media(max-width:620px){.tiles{grid-template-columns:1fr}.tile,.tile.w3{grid-column:auto;min-height:340px}}
+</style>
+<section class="styles" id="styles"><div class="wrap">
+  <div class="sh"><div><span class="kick" data-t="sE">Hər sahə üçün</span><h2 data-t="sT">İstənilən biznes — öz üslubu</h2></div><p data-t="sP">Kafe də, klinika da, kosmik startap da: sayt biznesin xarakterini göstərməlidir. Bu kartlar hər sahə üçün dizayn istiqamətidir.</p></div>
+  <div class="tiles">
+    <article class="tile w3 t-cafe"><div class="ph"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=70" alt="Kafe interyeri" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c1t">Kafe & qəhvəxana</span><div class="in"><h3>Slow mornings</h3><p data-t="c1p">İsti tonlar, böyük foto, menyu və masa rezervi.</p><div class="feat"><span data-t="fMenu">Menyu</span><span data-t="fRes">Rezerv</span><span>QR</span></div></div></article>
+    <article class="tile w3 t-salon"><div class="ph"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=70" alt="Gözəllik salonu" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c2t">Gözəllik salonu</span><div class="in"><h3>Maison Lumière</h3><p data-t="c2p">Zərif şrift, sakit rənglər, usta və vaxt seçimi ilə onlayn yazılış.</p><div class="feat"><span data-t="fBook">Onlayn yazılış</span><span data-t="fMasters">Ustalar</span></div></div></article>
+    <article class="tile t-clinic"><div class="ph"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=70" alt="Klinika" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c3t">Klinika & xəstəxana</span><div class="in"><h3 data-t="c3h">Etibar və aydınlıq</h3><p data-t="c3p">Həkimlər, xidmətlər, qiymətlər, növbəyə yazılış.</p></div></article>
+    <article class="tile t-space"><div class="ph"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=70" alt="Kosmos" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c4t">Startap & IT</span><div class="in"><h3>Beyond the horizon</h3><p data-t="c4p">Qaranlıq tema, animasiya, məhsul demosu.</p></div></article>
+    <article class="tile t-resto"><div class="ph"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="Restoran" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c5t">Restoran</span><div class="in"><h3>Saffron</h3><p data-t="c5p">Menyu, rezerv, tədbirlər və banketlər.</p></div></article>
+    <article class="tile w3 t-shop"><div class="ph"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=70" alt="Mağaza" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c6t">Mağaza & brend</span><div class="in"><h3>Winter Edit</h3><p data-t="c6p">Kataloq, filtrlər, səbət — sifariş WhatsApp-a və ya onlayn.</p><div class="feat"><span data-t="fCat">Kataloq</span><span data-t="fCart">Səbət</span></div></div></article>
+    <article class="tile w3 t-cafe"><div class="ph"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1100&q=70" alt="Şirniyyat və kofe" loading="lazy" onerror="this.remove()"></div><span class="tag" data-t="c7t">Şirniyyat evi</span><div class="in"><h3>Sweet moments</h3><p data-t="c7p">Tort kataloqu: bütöv və dilim qiyməti, səbət və WhatsApp sifarişi.</p><div class="feat"><span data-t="fCat">Kataloq</span><span data-t="fCart">Səbət</span></div></div></article>
+  </div>
+</div></section>
+
+<style>
+.works{padding:100px 0;background:var(--char);color:var(--ivory)}
+.works .kick{color:#e3a487}
+.works .sh p{color:#cfc5b8}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border:1px solid #3d3832;border-radius:22px;overflow:hidden;margin-bottom:22px;background:var(--char2)}
+.feature .ph{min-height:340px}
+.feature .tx{padding:clamp(26px,4vw,46px);display:flex;flex-direction:column;gap:12px;justify-content:center}
+.badge{align-self:start;background:var(--lil);color:#231a33;font:600 14px Onest;padding:6px 14px;border-radius:999px}
+.feature h3{font-size:clamp(32px,4vw,46px)}
+.feature p{margin:0;color:#d8cfc2}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:13.5px;border:1px solid #4d463f;color:#d8cfc2;border-radius:999px;padding:4px 12px}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}
+.links a{font-weight:600;color:#fff;text-decoration-color:var(--acc);text-underline-offset:4px}
+.wg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.wc{border:1px solid #3d3832;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--char2)}
+.wc .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.wc .st{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:#3a4a36;color:#d4ecc7}
+.wc .st.wip{background:#4a3f2d;color:#f3dcae}
+.wc .ic{font:600 15px Onest;color:#cfc5b8}
+.wc h3{font-size:25px}
+.wc p{margin:0;color:#cfc5b8;font-size:16px;flex:1}
+@media(max-width:960px){.wg{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:1fr}}
+@media(max-width:620px){.wg{grid-template-columns:1fr}}
+</style>
+<section class="works" id="works"><div class="wrap">
+  <div class="sh"><div><span class="kick" data-t="wE">Real layihələr</span><h2 data-t="wT">Mənim işlərim</h2></div><p data-t="wP">Backend, frontend və AI — hamısını özüm yazıram. Bəzi layihələr hələ inkişafdadır.</p></div>
+
+  <article class="feature">
+    <div class="ph"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=70" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="tx">
+      <span class="badge" data-t="fBadge">🏆 2-ci yer · Agentic AI müsabiqəsi</span>
+      <h3>Fintra</h3>
+      <p data-t="fP">Şəxsi maliyyə üçün AI agent: xərcləri izləyir, kart və kateqoriya limitləri qoyur, statistikanı göstərir. Telegram bot + veb dashboard, AZ/RU/EN, şəxsi məlumatların təhlükəsizliyi ön planda. Münsiflər onu "hazır startap" adlandırdı.</p>
+      <div class="tags"><span>Python</span><span>AI agent</span><span>MCP</span><span>Ollama</span><span>Telegram</span><span>Railway</span></div>
+      <div class="links"><a href="https://github.com/jalya07/Fintra" target="_blank" rel="noopener">GitHub →</a><a href="https://t.me/myfintra_bot" target="_blank" rel="noopener">@myfintra_bot →</a></div>
+    </div>
+  </article>
+
+  <div class="wg">
+    <article class="wc"><div class="top"><span class="ic">01</span><span class="st" data-t="done">Hazır</span></div><h3>MeetSpot</h3><p data-t="w1">Otaq rezervasiya sistemi: təqvim, qiymət kalkulyatoru, QR kodlu dashboard, balans, admin panel və Chart.js analitikası. Code Academy diplom layihəsi.</p><div class="tags"><span>ASP.NET Core</span><span>SQL Server</span><span>Redis</span><span>AWS</span></div><div class="links"><a href="https://github.com/jalya07/FINAL_APP" target="_blank" rel="noopener">GitHub →</a></div></article>
+    <article class="wc"><div class="top"><span class="ic">02</span><span class="st wip" data-t="wip">İnkişafda</span></div><h3>CareerPath AI</h3><p data-t="w2">Tələbələr və iş axtaranlar üçün AI köməkçi: CV analizi, kurs və təcrübə tövsiyələri, müsahibəyə hazırlıq. 5 nəfərlik komanda, mən — AI və full-stack.</p><div class="tags"><span>AI</span><span>PostgreSQL</span><span>PWA</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">03</span><span class="st" data-t="done">Hazır</span></div><h3>MyPlanner</h3><p data-t="w3">Şəxsi gündəlik planlayıcı: dərs blokları, tapşırıqlar, telefonda işləyir. Azure-da yayımlanıb.</p><div class="tags"><span>Minimal API</span><span>EF Core</span><span>SQLite</span><span>Azure</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">04</span><span class="st" data-t="done">Hazır</span></div><h3>Juan Store</h3><p data-t="w4">Ayaqqabı mağazası: kataloq, səbət, sifariş, Google ilə giriş, 2FA, email təsdiqi, admin panel.</p><div class="tags"><span>ASP.NET Core MVC</span><span>Identity</span><span>SQL Server</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">05</span><span class="st wip" data-t="wip">İnkişafda</span></div><h3>Careerbeam</h3><p data-t="w5">İş axtarış platforması: CV yüklə, bacarıqlarına uyğun vakansiyaları gör, şirkət xəbərləri. AZ/RU/EN.</p><div class="tags"><span>React</span><span>Web API</span><span>SQL Server</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">06</span><span class="st" data-t="tpl">Şablon</span></div><h3 data-t="w6t">Ailə saytı</h3><p data-t="w6">Foto və video qalereya, tarixə görə axtarış, ailə ağacı, hər üzv üçün şəxsi səhifə. Sifarişlə fərdiləşdirilir.</p><div class="tags"><span>Firebase</span><span>Cloudinary</span><span>JS</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">07</span><span class="st" data-t="done">Hazır</span></div><h3>Multikart</h3><p data-t="w7">Çoxsəhifəli e-ticarət frontendi: məhsul kataloqu, məhsul səhifəsi, bloq, tam responsiv.</p><div class="tags"><span>HTML/CSS/JS</span><span>Bootstrap 5</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">08</span><span class="st" data-t="done">Hazır</span></div><h3>Student API</h3><p data-t="w8">Tələbə və qrupların idarəsi üçün REST API: servis qatları, validasiya, DTO-lar.</p><div class="tags"><span>Web API</span><span>FluentValidation</span><span>EF Core</span></div></article>
+    <article class="wc"><div class="top"><span class="ic">09</span><span class="st" data-t="done">Hazır</span></div><h3 data-t="w9t">Şəxsi portfolio</h3><p data-t="w9">Layihələrim, bacarıqlarım və əlaqə — bir səhifədə.</p><div class="links"><a href="https://portfoliohesenlijale.netlify.app" target="_blank" rel="noopener" data-t="open">Saytı aç →</a></div></article>
+  </div>
+  <div class="links" style="margin-top:26px"><a href="https://github.com/jalya07" target="_blank" rel="noopener" data-t="gh">Bütün kodlar GitHub-da: github.com/jalya07 →</a></div>
+</div></section>
+
+<style>
+.prices{padding:100px 0}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px;background:#f8f4ee}
+.pc.hot{background:var(--char);color:var(--ivory);border-color:var(--char)}
+.pc .who{font:600 14px Onest;color:var(--acc)}
+.pc.hot .who{color:#e3a487}.pc.hot li,.pc.hot small{color:#d4cabd}
+.pc h3{font-size:28px}
+.pp{font:600 50px/1 "Playfair Display",serif}
+.pp small{font:400 16px Onest;color:var(--mut)}
+.pc ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:9px}
+.pc li{font-size:16.5px;color:var(--mut);padding-left:24px;position:relative}
+.pc li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:700}
+.tut{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border:1px solid var(--line);border-radius:20px;padding:24px 28px;background:#f8f4ee}
+.tut b{font:600 24px "Playfair Display",serif}.tut p{margin:4px 0 0;color:var(--mut);font-size:16.5px}
+.tut .pp{font-size:36px}
+@media(max-width:900px){.pg{grid-template-columns:1fr}}
+</style>
+<section class="prices" id="prices"><div class="wrap">
+  <div class="sh"><div><span class="kick" data-t="pE">Qiymətlər</span><h2 data-t="pT">Sadə və aydın</h2></div><p data-t="pP">Gizli ödəniş yoxdur. İlk eskiz pulsuzdur; sonra 50% başlayanda, 50% bəyəndikdən sonra.</p></div>
+  <div class="pg">
+    <div class="pc"><span class="who" data-t="p1w">Başlamaq üçün</span><h3 data-t="p1t">Vizit-sayt</h3><div class="pp">150₼ <small data-t="d3">· 3 gün</small></div><ul><li data-t="p1a">Bir səhifə: haqqınızda, xidmətlər, qiymətlər</li><li data-t="p1b">WhatsApp, zəng düyməsi və xəritə</li><li data-t="p1c">Instagram üçün link və QR kod</li></ul></div>
+    <div class="pc hot"><span class="who" data-t="p2w">Ən çox seçilən</span><h3 data-t="p2t">Biznes sayt</h3><div class="pp">300₼ <small data-t="d7">· 5–7 gün</small></div><ul><li data-t="p2a">Menyu, kataloq və ya xidmətlər — şəkil və qiymətlə</li><li data-t="p2b">Səbət və ya onlayn yazılış → WhatsApp</li><li data-t="p2c">2–3 dil, telefon üçün</li><li data-t="p2d">1 ay pulsuz dəyişikliklər</li></ul></div>
+    <div class="pc"><span class="who" data-t="p3w">Tələbələr üçün</span><h3 data-t="p3t">CV-sayt</h3><div class="pp">60₼ <small data-t="d2">· 2 gün</small></div><ul><li data-t="p3a">Təcrübə və magistratura müraciətləri üçün</li><li data-t="p3b">Layihələr, bacarıqlar, CV yükləmə</li><li data-t="p3c">Öz linkiniz: adınız.netlify.app</li></ul></div>
+  </div>
+  <div class="tut"><div><b data-t="tT">Dərslər: C#, SQL, alqoritmlər, riyaziyyat</b><p data-t="tP">İmtahana hazırlıq — mövzunu birlikdə aydınlaşdırırıq. Onlayn və ya üz-üzə.</p></div><div class="pp">25₼ <small data-t="hr">/ saat</small></div></div>
+</div></section>
+
+<style>
+.how{padding:100px 0;background:var(--paper2);border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.steps div{border-top:2px solid var(--ink);padding-top:20px}
+.steps b{font:600 15px Onest;color:var(--acc)}
+.steps h3{font-size:25px;margin:8px 0 6px}
+.steps p{margin:0;color:var(--mut);font-size:16.5px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.faq{padding:100px 0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:600 20px "Playfair Display",serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-family:Onest;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mut)}
+.ab{margin-top:22px;color:var(--mut)}
+@media(max-width:900px){.faq .wrap{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="how" id="how"><div class="wrap">
+  <div class="sh"><div><span class="kick" data-t="hE">Proses</span><h2 data-t="hT">Necə işləyirəm</h2></div></div>
+  <div class="steps">
+    <div><b>01</b><h3 data-t="s1">Yazırsınız</h3><p data-t="s1p">Instagram səhifənizi göndərin — nə lazım olduğunu birlikdə qərarlaşdırırıq.</p></div>
+    <div><b>02</b><h3 data-t="s2">Pulsuz eskiz</h3><p data-t="s2p">1–2 gündə ilk variantı göstərirəm. Bəyənməsəniz, heç nə ödəmirsiniz.</p></div>
+    <div><b>03</b><h3 data-t="s3">Hazır sayt</h3><p data-t="s3p">Sayt internetdə açılır, linki Instagram-a qoyursunuz, QR kodu çap edirsiniz.</p></div>
+    <div><b>04</b><h3 data-t="s4">Dəstək</h3><p data-t="s4p">Qiymət və ya menyu dəyişəndə yazırsınız — yeniləyirəm.</p></div>
+  </div>
+</div></section>
+<section class="faq"><div class="wrap">
+  <div><span class="kick">FAQ</span><h2 data-t="qT">Suallar</h2><p class="ab" data-t="ab">ADNSU-da kompüter mühəndisliyi üzrə 3-cü kurs tələbəsiyəm, Code Academy məzunuyam. .NET, frontend və AI ilə işləyirəm.</p></div>
+  <div>
+    <details><summary data-t="q1">Hansı sahələr üçün sayt edirsiniz?</summary><p data-t="a1">İstənilən: kafe, restoran, salon, klinika, mağaza, təhsil mərkəzi, startap, şəxsi brend. Hər birinə ayrıca dizayn.</p></details>
+    <details><summary data-t="q2">Hər ay pul ödəməliyəm?</summary><p data-t="a2">Xeyr. Sayt pulsuz hostinqdə işləyir. Yalnız öz domeninizi istəsəniz, ildə bir dəfə domen haqqı.</p></details>
+    <details><summary data-t="q3">Şəkillər və mətnlər?</summary><p data-t="a3">Instagram-dakı şəkilləriniz kifayətdir. Mətnləri özüm yazıram, siz yoxlayırsınız.</p></details>
+    <details><summary data-t="q4">Bəyənməsəm?</summary><p data-t="a4">İlk eskiz pulsuzdur. Qalan 50%-i yalnız nəticədən razı qaldıqda ödəyirsiniz.</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{position:relative;color:var(--ivory);padding:120px 0;text-align:center;overflow:hidden;background:var(--char)}
+.contact .bg{position:absolute;inset:0}
+.contact .bg::after{content:"";position:absolute;inset:0;background:rgba(25,22,19,.84)}
+.contact .wrap{position:relative}
+.contact .big{font-size:clamp(54px,10vw,128px);margin:10px 0}
+.contact .kick{color:#e3a487}
+.contact p{max-width:30em;margin:0 auto;color:#e5dccf;font-size:19px}
+.contact small{display:block;margin-top:18px;color:#bdb3a6;font-size:15px}
+footer{background:var(--char);color:#a39a8e;font-size:14px;border-top:1px solid #3a3530}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
+</style>
+<section class="contact" id="contact">
+  <div class="bg ph"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1800&q=70" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="wrap">
+    <span class="kick" data-t="cE">Gəlin danışaq</span>
+    <span class="big"><span class="script" style="text-transform:none;font-size:1.2em" id="cs">S</span><span data-t="cW">aytınız</span></span>
+    <p data-t="cP">bu həftə hazır ola bilər. Instagram linkinizi göndərin — ilk eskizi pulsuz hazırlayım.</p>
+    <div class="cta"><a class="btn light wa" href="#" data-t="cta1">WhatsApp-a yaz</a><a class="btn ghost" href="tel:+994502896446">050 289 64 46</a></div>
+    <small>jalahasanli07@gmail.com</small>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Jalə Həsənli</span><span><a href="https://github.com/jalya07" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/jalya-hesenli-35455535a" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
+
+<script>
+{
+const WA="994502896446";
+const RU={role:"full-stack разработчик · Баку",nS:"Дизайны",nW:"Работы",nP:"Цены",nC:"Контакты",e1:"Для вашего бизнеса",hw2:"сайт",note:"кафе, салон, клиника, магазин — для каждого свой дизайн",hw3:"оздам",sub:"Не шаблон — в ваших цветах, с вашими фото и под ваших клиентов. Меню, каталог, онлайн-запись, заказы прямо в WhatsApp.",cta1:"Написать в WhatsApp",cta2:"Мои работы",tr1:"проектов",tr2b:"2 место",tr2:"конкурс AI-агентов",
+sE:"Для любой сферы",sT:"Любой бизнес — свой стиль",sP:"И кафе, и клиника, и космический стартап: сайт должен передавать характер бизнеса. Эти карточки — направления дизайна для разных сфер.",c1t:"Кафе и кофейни",c1p:"Тёплые тона, большие фото, меню и бронь столов.",c2t:"Салон красоты",c2p:"Изящный шрифт, спокойные цвета, онлайн-запись с выбором мастера и времени.",c3t:"Клиника и больница",c3h:"Доверие и ясность",c3p:"Врачи, услуги, цены, запись на приём.",c4t:"Стартап и IT",c4p:"Тёмная тема, анимации, демо продукта.",c5t:"Ресторан",c5p:"Меню, бронь, события и банкеты.",c6t:"Магазин и бренд",c6p:"Каталог, фильтры, корзина — заказ в WhatsApp или онлайн.",c7t:"Кондитерская",c7p:"Каталог тортов: цена целиком и кусочком, корзина и заказ в WhatsApp.",fMenu:"Меню",fRes:"Бронь",fBook:"Онлайн-запись",fMasters:"Мастера",fCat:"Каталог",fCart:"Корзина",
+wE:"Реальные проекты",wT:"Мои работы",wP:"Бэкенд, фронтенд и AI — всё пишу сама. Некоторые проекты ещё в разработке.",fBadge:"🏆 2 место · конкурс Agentic AI",fP:"AI-агент для личных финансов: следит за расходами, ставит лимиты по картам и категориям, показывает статистику. Telegram-бот + веб-дашборд, AZ/RU/EN, безопасность личных данных на первом месте. Жюри назвало его «готовым стартапом».",done:"Готово",wip:"В разработке",tpl:"Шаблон",w1:"Система бронирования комнат: календарь, калькулятор цены, дашборд с QR-кодами, баланс, админ-панель с аналитикой Chart.js. Дипломный проект Code Academy.",w2:"AI-помощник для студентов и ищущих работу: анализ CV, курсы и стажировки, подготовка к собеседованию. Команда из 5 человек, я — AI и full-stack.",w3:"Личный планировщик дня: учебные блоки, задачи, работает с телефона. Развёрнут в Azure.",w4:"Магазин обуви: каталог, корзина, заказы, вход через Google, 2FA, подтверждение почты, админ-панель.",w5:"Платформа поиска работы: загрузи CV, смотри вакансии под свои навыки, новости компаний. AZ/RU/EN.",w6t:"Семейный сайт",w6:"Фото- и видеогалерея, поиск по дате, семейное древо, страница для каждого члена семьи. Настраивается под заказ.",w7:"Многостраничный фронтенд интернет-магазина: каталог, страница товара, блог, полностью адаптивный.",w8:"REST API для управления студентами и группами: сервисный слой, валидация, DTO.",w9t:"Личное портфолио",w9:"Мои проекты, навыки и контакты — на одной странице.",open:"Открыть сайт →",gh:"Весь код на GitHub: github.com/jalya07 →",
+pE:"Цены",pT:"Просто и понятно",pP:"Без скрытых платежей. Первый эскиз бесплатно; дальше 50% на старте, 50% — когда понравится.",p1w:"Чтобы начать",p1t:"Сайт-визитка",d3:"· 3 дня",p1a:"Одна страница: о вас, услуги, цены",p1b:"WhatsApp, кнопка звонка и карта",p1c:"Ссылка для Instagram и QR-код",p2w:"Чаще всего выбирают",p2t:"Сайт для бизнеса",d7:"· 5–7 дней",p2a:"Меню, каталог или услуги — с фото и ценами",p2b:"Корзина или онлайн-запись → WhatsApp",p2c:"2–3 языка, удобно с телефона",p2d:"1 месяц бесплатных правок",p3w:"Для студентов",p3t:"Сайт-резюме",d2:"· 2 дня",p3a:"Для стажировок и магистратуры",p3b:"Проекты, навыки, скачивание CV",p3c:"Своя ссылка: имя.netlify.app",tT:"Уроки: C#, SQL, алгоритмы, математика",tP:"Подготовка к экзамену — разбираем темы вместе. Онлайн или вживую.",hr:"/ час",
+hE:"Процесс",hT:"Как я работаю",s1:"Вы пишете",s1p:"Присылаете ссылку на Instagram — вместе решаем, что нужно.",s2:"Бесплатный эскиз",s2p:"Через 1–2 дня показываю первый вариант. Не понравится — ничего не платите.",s3:"Готовый сайт",s3p:"Сайт в интернете, ссылку ставите в Instagram, QR-код печатаете.",s4:"Поддержка",s4p:"Поменялись цены или меню — пишете, я обновляю.",qT:"Вопросы",ab:"Студентка 3 курса АДНСУ (компьютерная инженерия), выпускница Code Academy. Работаю с .NET, фронтендом и AI.",q1:"Для каких сфер делаете сайты?",a1:"Для любых: кафе, рестораны, салоны, клиники, магазины, учебные центры, стартапы, личный бренд. Для каждого — свой дизайн.",q2:"Нужно платить каждый месяц?",a2:"Нет. Сайт на бесплатном хостинге. Только свой домен, если захотите, — раз в год.",q3:"Фото и тексты?",a3:"Хватит фото из вашего Instagram. Тексты пишу сама, вы проверяете.",q4:"А если не понравится?",a4:"Первый эскиз бесплатный. Вторые 50% — только если довольны результатом.",cE:"Давайте обсудим",cW:"айт",cP:"может быть готов уже на этой неделе. Пришлите ссылку на Instagram — первый эскиз сделаю бесплатно."};
+const base={};document.querySelectorAll("[data-t]").forEach(e=>base[e.dataset.t]=e.textContent);
+document.querySelectorAll("a.wa").forEach(a=>{a.href="https://wa.me/"+WA+"?text="+encodeURIComponent("Salam! Sayt barədə yazıram.");a.target="_blank";a.rel="noopener"});
+const inds={az:["Kafe","Restoran","Gözəllik salonu","Klinika","Mağaza","Startap","Təhsil mərkəzi","Fitnes studiya","Şəxsi brend","Şirniyyat evi"],ru:["Кафе","Ресторан","Салон красоты","Клиника","Магазин","Стартап","Учебный центр","Фитнес-студия","Личный бренд","Кондитерская"]};
+const sm={az:{l1:["Ö","z"],q:"Q",c:"S"},ru:{l1:["В","аш"],q:"С",c:"С"}};
+const l1=document.querySelector(".l1"),l3s=document.querySelector(".l3 .script"),cs=document.getElementById("cs");
+function set(L){
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=L==="ru"?(RU[k]??base[k]):base[k]});
+ l1.innerHTML=`<span class="script">${sm[L].l1[0]}</span>${sm[L].l1[1]}`;l3s.textContent=sm[L].q;cs.textContent=sm[L].c;
+ const a=inds[L];document.getElementById("mq").innerHTML=a.concat(a).map(x=>`<span>${x}</span>`).join("");
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+ try{localStorage.setItem("jh-lang",L)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>set(b.dataset.l));
+let L="az";try{L=localStorage.getItem("jh-lang")||"az"}catch(e){}set(L);
+}
+</script>
+</body>
+</html>
